@@ -52,7 +52,7 @@ const Navbar = () => (
           />
         </div>
         <button className="bg-white border border-gray-300 text-gray-600 text-sm font-medium py-1.5 px-3 rounded-full hover:bg-gray-50 transition-colors hidden sm:block">
-          Try Quora+
+          Narayan Rungta
         </button>
       </div>
 
